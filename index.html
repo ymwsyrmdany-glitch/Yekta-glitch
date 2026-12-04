@@ -11,7 +11,7 @@ h1{text-align:center;font-size:clamp(24px,5vw,35px)}.intro{text-align:center;col
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:22px}.mod{background:linear-gradient(145deg,#172b4c,#101b32);border:1px solid #35577f;border-radius:18px;padding:18px}.mod h2{color:#8fd4ff}.mod p{color:#d2def2;line-height:1.9;font-size:14px}.small{color:#9eb4d4;font-size:12px}
 .warning{margin:22px 0;padding:16px;border-radius:16px;background:#4a1d27;border:1px solid #ff647b;color:#fff0f2;line-height:2;font-weight:bold}
 .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}a.btn,button.btn{border:0;border-radius:14px;padding:14px 22px;font-size:16px;font-weight:bold;text-decoration:none;cursor:pointer;min-width:190px;text-align:center}
-.blue{background:linear-gradient(135deg,#168cff,#0756c9);color:white}.red{background:linear-gradient(135deg,#ff5263,#c91d37);color:white}
+.blue{background:linear-gradient(135deg,#168cff,#0756c9);color:white}.green{background:linear-gradient(135deg,#20c978,#078447);color:white}.red{background:linear-gradient(135deg,#ff5263,#c91d37);color:white}
 .invite{text-align:center;padding:35px 20px}.rubika{width:82px;height:82px;border-radius:24px;margin:auto;background:linear-gradient(135deg,#ff7a28,#e60059,#563bff,#008cff);display:grid;place-items:center;font-size:45px;font-weight:bold;box-shadow:0 0 28px #168cff66}
 footer{text-align:center;margin-top:22px}@media(max-width:480px){.panel{padding:18px}.actions .btn{width:100%}}
 </style></head>
@@ -30,7 +30,7 @@ footer{text-align:center;margin-top:22px}@media(max-width:480px){.panel{padding:
 <section id="invite" class="screen panel invite">
 <div class="rubika">R</div><h1>به کانال LegendCraft بپیوند!</h1>
 <p class="intro">ویدئو های ماینکرافتی و تنوع بالا در انتظار شماست</p>
-<div class="actions"><a class="btn blue" href="https://rubika.ir/legendcraft_iran" target="_blank" rel="noopener">ورود به کانال روبیکا</a><button class="btn red" onclick="showPage('mods')">برگشتن به صفحه مودها</button></div>
+<div class="actions"><a class="btn blue" href="https://rubika.ir/legendcraft_iran" target="_blank" rel="noopener">ورود به کانال روبیکا</a><a class="btn green" href="https://rubika.ir/legendcraft_iran" target="_blank" rel="noopener">انتقادات و پیشنهادات و از طریق این گزینه مود خود را پیشنهاد دهید</a><button class="btn red" onclick="showPage('mods')">برگشتن به صفحه مودها</button></div>
 </section><footer>LegendCraft • Minecraft</footer></main>
 <script>function showPage(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}</script>
 </body></html>
