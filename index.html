@@ -1,174 +1,36 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LegendCraft</title>
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a35"><title>LegendCraft</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  min-height: 100vh;
-  background: radial-gradient(circle, #18345c, #02030a);
-  color: white;
-  font-family: Tahoma, Arial, sans-serif;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
-
-.container {
-  width: 100%;
-  max-width: 700px;
-  text-align: center;
-  background: #080d18;
-  border: 2px solid #263b58;
-  box-shadow: 0 0 35px #008cff55;
-  padding: 35px 20px;
-  border-radius: 15px;
-}
-
-.logo {
-  font-family: Impact, Tahoma, sans-serif;
-  font-size: clamp(45px, 10vw, 75px);
-  font-weight: 900;
-  color: white;
-  text-shadow: 4px 4px #000, 0 0 20px #7cff18;
-  direction: ltr;
-}
-
-.logo span {
-  color: #7cff18;
-}
-
-.message {
-  font-size: clamp(20px, 5vw, 30px);
-  font-weight: bold;
-  line-height: 2;
-  margin: 25px 0;
-}
-
-.message .green {
-  color: #7cff18;
-}
-
-.message .orange {
-  color: #ffb21a;
-}
-
-.rubika-logo {
-  width: 100px;
-  height: 100px;
-  margin: 25px auto 10px;
-  border-radius: 25px;
-  background: linear-gradient(135deg, #ff6a00, #e600a9, #5142ff, #00c8ff);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 55px;
-  box-shadow: 0 0 25px #008cff66;
-}
-
-.rubika-name {
-  font-size: 22px;
-  font-weight: bold;
-  margin-bottom: 25px;
-}
-
-.buttons {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-}
-
-.btn {
-  min-height: 110px;
-  padding: 15px;
-  border-radius: 10px;
-  color: white;
-  font-size: 20px;
-  font-weight: bold;
-  text-decoration: none;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  gap: 10px;
-  text-shadow: 0 2px 4px black;
-  cursor: pointer;
-}
-
-.blue {
-  background: linear-gradient(#087cff, #00336d);
-  border: 3px solid #16aaff;
-}
-
-.red {
-  background: linear-gradient(#ff2525, #650000);
-  border: 3px solid #ff5555;
-}
-
-.btn small {
-  font-size: 13px;
-}
-
-footer {
-  margin-top: 30px;
-  color: #7cff18;
-  direction: ltr;
-}
-
-@media(max-width: 450px) {
-  .buttons {
-    grid-template-columns: 1fr;
-  }
-}
-</style>
-</head>
-
-<body>
-
-<div class="container">
-
-  <div class="logo">
-    LEGEND<br>
-    <span>CRAFT</span>
-  </div>
-
-  <div class="message">
-    ویدئو های <span class="green">ماینکرافتی</span> و<br>
-    <span class="orange">تنوع بالا</span> در انتظار شماست
-  </div>
-
-  <div class="rubika-logo">◆</div>
-  <div class="rubika-name">روبیکا</div>
-
-  <div class="buttons">
-
-    <a class="btn blue"
-       href="https://rubika.ir/legendcraft_iran">
-       ورود 🔹
-       <small>ورود به کانال روبیکا</small>
-    </a>
-
-    <button class="btn red"
-      onclick="history.back()">
-      برگشتن به صفحه مود ها ⬅
-    </button>
-
-  </div>
-
-  <footer>
-    ✦ LegendCraft.com ✦
-  </footer>
-
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#193c70,#101a35 55%,#080d1c);color:#f7f9ff;font-family:Tahoma,Arial,sans-serif}
+.wrap{width:min(900px,92%);margin:auto;padding:28px 0}.head{text-align:center;margin:10px 0 25px}.brand{font-size:clamp(40px,9vw,66px);font-weight:900;text-shadow:0 4px 0 #071126,0 0 24px #36a5ff}.brand span{color:#62c5ff}.sub,footer{color:#a9bddc;font-size:13px}
+.panel{background:#091227eF;border:1px solid #4775a866;border-radius:24px;padding:24px;box-shadow:0 18px 55px #0008}.screen{display:none}.screen.active{display:block}
+h1{text-align:center;font-size:clamp(24px,5vw,35px)}.intro{text-align:center;color:#d8e6ff;line-height:2}.tag{display:inline-block;background:#183c66;border:1px solid #3c9ce8;color:#a9ddff;padding:7px 14px;border-radius:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin-top:22px}.mod{background:linear-gradient(145deg,#172b4c,#101b32);border:1px solid #35577f;border-radius:18px;padding:18px}.mod h2{color:#8fd4ff}.mod p{color:#d2def2;line-height:1.9;font-size:14px}.small{color:#9eb4d4;font-size:12px}
+.warning{margin:22px 0;padding:16px;border-radius:16px;background:#4a1d27;border:1px solid #ff647b;color:#fff0f2;line-height:2;font-weight:bold}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}a.btn,button.btn{border:0;border-radius:14px;padding:14px 22px;font-size:16px;font-weight:bold;text-decoration:none;cursor:pointer;min-width:190px;text-align:center}
+.blue{background:linear-gradient(135deg,#168cff,#0756c9);color:white}.red{background:linear-gradient(135deg,#ff5263,#c91d37);color:white}
+.invite{text-align:center;padding:35px 20px}.rubika{width:82px;height:82px;border-radius:24px;margin:auto;background:linear-gradient(135deg,#ff7a28,#e60059,#563bff,#008cff);display:grid;place-items:center;font-size:45px;font-weight:bold;box-shadow:0 0 28px #168cff66}
+footer{text-align:center;margin-top:22px}@media(max-width:480px){.panel{padding:18px}.actions .btn{width:100%}}
+</style></head>
+<body><main class="wrap">
+<header class="head"><div class="brand">Legend<span>Craft</span></div><div class="sub">دنیای مودها و ویدئوهای ماینکرافتی</div></header>
+<section id="mods" class="screen active panel">
+<div style="text-align:center"><span class="tag">Minecraft Java • Fabric 1.16.5</span></div>
+<h1>مودهای ماینکرافت LegendCraft</h1><p class="intro">مودهای نسخهٔ 1.16.5 Fabric را از صفحه‌های Modrinth بررسی و دریافت کن.</p>
+<div class="cards">
+<article class="mod"><h2>EmoteCraft</h2><p>برای اجرای ایموت‌ها و انیمیشن‌های شخصیت در ماینکرافت.</p><div class="small">نسخهٔ هدف: 1.16.5 • Fabric</div><div class="actions"><a class="btn blue" href="https://modrinth.com/mod/emotecraft" target="_blank" rel="noopener">صفحه EmoteCraft</a></div></article>
+<article class="mod"><h2>Animation Lib</h2><p>کتابخانهٔ انیمیشن موردنیاز طبق هشدار این راهنما؛ نسخهٔ سازگار را بررسی کن.</p><div class="small">وابستگی موردنیاز برای EmoteCraft</div><div class="actions"><a class="btn blue" href="https://modrinth.com/search?q=animation%20library" target="_blank" rel="noopener">جست‌وجو در Modrinth</a></div></article>
 </div>
-
-</body>
-</html>
+<div class="warning">هشدار جدی ⚠️⚠️<br>EmoteCraft بدون Animation Lib کار نمی‌کند. حتماً وابستگی سازگار با Minecraft 1.16.5 و Fabric را نصب کن.</div>
+<div class="actions"><button class="btn blue" onclick="showPage('invite')">رفتن به صفحه دعوت کانال</button></div>
+</section>
+<section id="invite" class="screen panel invite">
+<div class="rubika">R</div><h1>به کانال LegendCraft بپیوند!</h1>
+<p class="intro">ویدئو های ماینکرافتی و تنوع بالا در انتظار شماست</p>
+<div class="actions"><a class="btn blue" href="https://rubika.ir/legendcraft_iran" target="_blank" rel="noopener">ورود به کانال روبیکا</a><button class="btn red" onclick="showPage('mods')">برگشتن به صفحه مودها</button></div>
+</section><footer>LegendCraft • Minecraft</footer></main>
+<script>function showPage(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}</script>
+</body></html>
