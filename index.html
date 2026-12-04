@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LegendCraft</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle, #18345c, #02030a);
+  color: white;
+  font-family: Tahoma, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  text-align: center;
+  background: #080d18;
+  border: 2px solid #263b58;
+  box-shadow: 0 0 35px #008cff55;
+  padding: 35px 20px;
+  border-radius: 15px;
+}
+
+.logo {
+  font-family: Impact, Tahoma, sans-serif;
+  font-size: clamp(45px, 10vw, 75px);
+  font-weight: 900;
+  color: white;
+  text-shadow: 4px 4px #000, 0 0 20px #7cff18;
+  direction: ltr;
+}
+
+.logo span {
+  color: #7cff18;
+}
+
+.message {
+  font-size: clamp(20px, 5vw, 30px);
+  font-weight: bold;
+  line-height: 2;
+  margin: 25px 0;
+}
+
+.message .green {
+  color: #7cff18;
+}
+
+.message .orange {
+  color: #ffb21a;
+}
+
+.rubika-logo {
+  width: 100px;
+  height: 100px;
+  margin: 25px auto 10px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ff6a00, #e600a9, #5142ff, #00c8ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 55px;
+  box-shadow: 0 0 25px #008cff66;
+}
+
+.rubika-name {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.btn {
+  min-height: 110px;
+  padding: 15px;
+  border-radius: 10px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  text-shadow: 0 2px 4px black;
+  cursor: pointer;
+}
+
+.blue {
+  background: linear-gradient(#087cff, #00336d);
+  border: 3px solid #16aaff;
+}
+
+.red {
+  background: linear-gradient(#ff2525, #650000);
+  border: 3px solid #ff5555;
+}
+
+.btn small {
+  font-size: 13px;
+}
+
+footer {
+  margin-top: 30px;
+  color: #7cff18;
+  direction: ltr;
+}
+
+@media(max-width: 450px) {
+  .buttons {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="logo">
+    LEGEND<br>
+    <span>CRAFT</span>
+  </div>
+
+  <div class="message">
+    ویدئو های <span class="green">ماینکرافتی</span> و<br>
+    <span class="orange">تنوع بالا</span> در انتظار شماست
+  </div>
+
+  <div class="rubika-logo">◆</div>
+  <div class="rubika-name">روبیکا</div>
+
+  <div class="buttons">
+
+    <a class="btn blue"
+       href="https://rubika.ir/legendcraft_iran">
+       ورود 🔹
+       <small>ورود به کانال روبیکا</small>
+    </a>
+
+    <button class="btn red"
+      onclick="history.back()">
+      برگشتن به صفحه مود ها ⬅
+    </button>
+
+  </div>
+
+  <footer>
+    ✦ LegendCraft.com ✦
+  </footer>
+
+</div>
+
+</body>
+</html>
