@@ -125,6 +125,32 @@ footer{text-align:center;margin-top:22px}
   <article class="card"><div class="bigicon">🧰</div><h2>آموزش و راهنما</h2><p>موضوعاتی مثل نصب Fabric، کار با PojavLauncher و رفع خطاهای رایج می‌توانند به شکل قسمت‌های کوتاه صوتی منتشر شوند.</p><span class="tag">در حال آماده‌سازی</span></article>
   <article class="card"><div class="bigicon">💡</div><h2>پیشنهاد موضوع</h2><p>موضوع پادکست بعدی را به مدیریت LegendCraft پیشنهاد بده.</p><a class="btn green" href="https://rubika.ir/samigkashani" target="_blank" rel="noopener">ارسال پیشنهاد پادکست</a></article>
  </div>
+
+ <div class="card" style="margin-top:18px;border:2px solid #ffd56a">
+  <div class="bigicon">🎶</div><h2>پخش‌کنندهٔ موزیک LegendCraft</h2>
+  <p>چهار آهنگ اورجینال قبلی حفظ شده‌اند. از دکمه‌های شروع، قبلی، بعدی و توقف استفاده کن.</p>
+  <div style="text-align:center;margin:12px 0"><strong id="lcTrackName">Pixel Craft Adventure</strong></div>
+  <audio id="lcAudio" preload="metadata" style="width:100%"><source src="01_Pixel_Craft_Adventure.mp3" type="audio/mpeg"></audio>
+  <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px">
+   <button class="btn green" onclick="lcPlay()">▶ شروع / ادامه</button>
+   <button class="btn blue" onclick="lcPrev()">⏮ موزیک قبلی</button>
+   <button class="btn blue" onclick="lcNext()">⏭ موزیک بعدی</button>
+   <button class="btn red" onclick="lcStop()">⏹ Stop</button>
+  </div>
+  <p class="small" style="text-align:center;margin-top:10px">برای پخش آفلاین، فایل HTML و MP3ها را در یک پوشه نگه دار.</p>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <div class="bigicon">🌐</div><h2>منابع آهنگ و سایت‌های معرفی‌شده</h2>
+  <p>برای انتخاب و دانلود آهنگ، خود سایت را باز کن؛ این لینک‌ها آهنگ‌های سایت‌ها را خودکار دانلود یا داخل سایت بازنشر نمی‌کنند.</p>
+  <div class="cards">
+   <article class="card"><h2>موزیک‌دل</h2><a class="btn green" href="https://musicdel.ir/" target="_blank" rel="noopener">باز کردن موزیک‌دل ↗</a></article>
+   <article class="card"><h2>آپ موزیک</h2><a class="btn green" href="https://upmusics.com/" target="_blank" rel="noopener">باز کردن آپ موزیک ↗</a></article>
+   <article class="card"><h2>کافه موزیک</h2><a class="btn green" href="https://cafeemusic.ir/" target="_blank" rel="noopener">باز کردن کافه موزیک ↗</a></article>
+   <article class="card"><h2>سویل موزیک</h2><a class="btn green" href="https://sevilmusics.com/" target="_blank" rel="noopener">باز کردن سویل موزیک ↗</a></article>
+   <article class="card"><h2>ناجی موزیک</h2><a class="btn green" href="https://njmic.ir/" target="_blank" rel="noopener">باز کردن ناجی موزیک ↗</a></article>
+   <article class="card"><h2>سخاموزیک</h2><a class="btn green" href="https://sakhamusic.ir/" target="_blank" rel="noopener">باز کردن سخاموزیک ↗</a></article>
+  </div>
+ </div>
  <div class="card" style="margin-top:18px">
   <div class="bigicon">🌍</div>
   <h2>دسته‌بندی آهنگ‌ها بر اساس زبان</h2>
@@ -180,6 +206,20 @@ async function loadMods(reset){
  finally{modBusy=false}
 }
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+const lcTracks=[
+ {name:'Pixel Craft Adventure',file:'01_Pixel_Craft_Adventure.mp3'},
+ {name:'Chill Clouds',file:'02_Chill_Clouds.mp3'},
+ {name:'Celestial Piano',file:'03_Celestial_Piano.mp3'},
+ {name:'Arcade Bounce',file:'04_Arcade_Bounce.mp3'}
+];let lcIndex=0;const lcAudio=document.getElementById('lcAudio');
+function lcLoad(){lcAudio.src=lcTracks[lcIndex].file;document.getElementById('lcTrackName').textContent=lcTracks[lcIndex].name;lcAudio.load()}
+function lcPlay(){lcAudio.play().catch(()=>{document.getElementById('lcTrackName').textContent=lcTracks[lcIndex].name+' (برای پخش فایل‌ها را کنار HTML قرار بده)'})}
+function lcStop(){lcAudio.pause();lcAudio.currentTime=0}
+function lcPrev(){lcIndex=(lcIndex-1+lcTracks.length)%lcTracks.length;lcLoad();lcPlay()}
+function lcNext(){lcIndex=(lcIndex+1)%lcTracks.length;lcLoad();lcPlay()}
+lcAudio.addEventListener('ended',lcNext);
+
 </script>
 </body>
 </html>
