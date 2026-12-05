@@ -7,14 +7,14 @@
 <title>LegendCraft | دنیای ماینکرافت</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=Righteous&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=Press+Start+2P&family=Righteous&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 :root{--bg:#101a35;--panel:#091227ee;--blue:#168cff;--green:#20c978;--red:#ff5263;--line:#4775a866;--text:#f7f9ff;--muted:#a9bddc}
 body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#193c70,#101a35 55%,#080d1c);color:var(--text);font-family:"Vazirmatn",Tahoma,Arial,sans-serif}
 .wrap{width:min(1050px,93%);margin:auto;padding:22px 0 30px}
 .head{text-align:center;margin:10px 0 22px}
-.brand{font-family:"Righteous","Vazirmatn",sans-serif;font-size:clamp(39px,9vw,66px);font-weight:900;text-shadow:0 4px 0 #071126,0 0 24px #36a5ff}
+.brand{font-family:"Press Start 2P","Righteous",monospace;font-size:clamp(22px,5.2vw,42px);font-weight:400;line-height:1.8;letter-spacing:-2px;text-shadow:3px 3px 0 #071126,0 0 24px #36a5ff}
 .brand span{color:#62c5ff}
 .sub,footer{color:#a9bddc;font-size:13px}
 .iran-banner{margin:17px auto;padding:13px 10px;border-radius:15px;text-align:center;font-weight:900;font-size:clamp(18px,4.7vw,27px);background:linear-gradient(90deg,#159447 0 33.33%,#fff 33.33% 66.66%,#e83242 66.66%);color:#101a35;box-shadow:0 0 18px #25c87555;animation:pulse 2.4s ease-in-out infinite}
@@ -66,6 +66,7 @@ footer{text-align:center;margin-top:22px}
   <article class="card"><div class="bigicon">🧩</div><h2>مرکز مودها</h2><p>جست‌وجو و دریافت مودهای Minecraft Java Fabric 1.16.5 با فهرست پویا از Modrinth.</p><button class="btn blue" onclick="showPage('mods')">ورود به خدمات مود ←</button></article>
   <article class="card"><div class="bigicon">🚀</div><h2>مرکز لانچرها</h2><p>صفحهٔ اختصاصی MojoLauncher و PojavLauncher، لوگو، لینک بازار و راه دریافت مستقیم رسمی.</p><button class="btn green" onclick="showPage('launchers')">ورود به لانچرها ←</button></article>
   <article class="card"><div class="bigicon">📢</div><h2>کانال و ارتباط</h2><p>ورود به کانال روبیکا، ارسال پیشنهاد برای مودها و ارتباط با مدیریت.</p><button class="btn red" onclick="showPage('channel')">ورود به صفحهٔ کانال ←</button></article>
+  <article class="card"><div class="bigicon">🎙️</div><h2>مرکز پادکست</h2><p>صفحهٔ اختصاصی پادکست‌های ماینکرافتی LegendCraft؛ معرفی قسمت‌ها و دسترسی به فایل‌های صوتی.</p><button class="btn gold" onclick="showPage('podcast')">ورود به خدمات پادکست ←</button></article>
  </div>
 </section>
 
@@ -114,6 +115,41 @@ footer{text-align:center;margin-top:22px}
  </div>
  <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button></div>
 </section>
+
+<section id="podcast" class="screen panel">
+ <div style="text-align:center"><div class="logoBox" style="background:linear-gradient(135deg,#ffd56a,#d98c18);font-size:40px">🎙️</div><span class="tag">LegendCraft Audio</span></div>
+ <h1>🎧 خدمات پادکست LegendCraft</h1>
+ <p class="intro">اینجا خانهٔ پادکست‌های ماینکرافتی LegendCraft است؛ گفت‌وگو دربارهٔ مودها، لانچرها، آموزش‌ها و خبرهای دنیای Minecraft.</p>
+ <div class="cards">
+  <article class="card"><div class="bigicon">🎮</div><h2>پادکست ماینکرافت</h2><p>معرفی مودهای جذاب، تجربهٔ بازی و ایده‌های ساخت‌وساز. قسمت‌های صوتی پس از آماده‌شدن در همین بخش قرار می‌گیرند.</p><span class="tag">قسمت‌ها به‌زودی</span></article>
+  <article class="card"><div class="bigicon">🧰</div><h2>آموزش و راهنما</h2><p>موضوعاتی مثل نصب Fabric، کار با PojavLauncher و رفع خطاهای رایج می‌توانند به شکل قسمت‌های کوتاه صوتی منتشر شوند.</p><span class="tag">در حال آماده‌سازی</span></article>
+  <article class="card"><div class="bigicon">💡</div><h2>پیشنهاد موضوع</h2><p>موضوع پادکست بعدی را به مدیریت LegendCraft پیشنهاد بده.</p><a class="btn green" href="https://rubika.ir/samigkashani" target="_blank" rel="noopener">ارسال پیشنهاد پادکست</a></article>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <div class="bigicon">🌍</div>
+  <h2>دسته‌بندی آهنگ‌ها بر اساس زبان</h2>
+  <p>هر زبان بخش جداگانهٔ خودش را دارد. آهنگ‌ها و قسمت‌های صوتیِ دارای مجوز یا اجازهٔ انتشار در دستهٔ مربوط قرار می‌گیرند.</p>
+  <div class="cards">
+   <article class="card"><div class="bigicon">🇮🇷</div><h2>آهنگ‌های فارسی</h2><p>موسیقی و پادکست‌های فارسی</p><span class="tag">بخش فارسی</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+   <article class="card"><div class="bigicon">🇬🇧</div><h2>آهنگ‌های انگلیسی</h2><p>موسیقی و پادکست‌های انگلیسی</p><span class="tag">English</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+   <article class="card"><div class="bigicon">🇸🇦</div><h2>آهنگ‌های عربی</h2><p>موسیقی و پادکست‌های عربی</p><span class="tag">العربية</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+   <article class="card"><div class="bigicon">🇹🇷</div><h2>آهنگ‌های ترکی</h2><p>موسیقی و پادکست‌های ترکی</p><span class="tag">Türkçe</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+  </div>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <div class="bigicon">🎵</div>
+  <h2>کتابخانهٔ موسیقی</h2>
+  <p>مجموعه‌ای از آهنگ‌های قابل‌استفاده با مجوز روشن برای پادکست و محتوای LegendCraft. از این کتابخانه‌ها سبک دلخواهت را انتخاب کن؛ مجوز هر قطعه را پیش از استفاده بررسی کن.</p>
+  <div class="cards">
+   <article class="card"><h2>🌌 Pixabay Music</h2><p>موسیقی‌های متنوع برای پس‌زمینه، بازی و پادکست. شرایط مجوز همان قطعه را بررسی کن.</p><a class="btn green" href="https://pixabay.com/music/" target="_blank" rel="noopener">باز کردن کتابخانهٔ Pixabay</a></article>
+   <article class="card"><h2>🎼 Free Music Archive</h2><p>آهنگ‌های مستقل با مجوزهای گوناگون؛ مجوز هر آهنگ ممکن است متفاوت باشد و بعضی استفاده‌ها نیاز به ذکر نام سازنده دارند.</p><a class="btn blue" href="https://freemusicarchive.org/" target="_blank" rel="noopener">باز کردن Free Music Archive</a></article>
+   <article class="card"><h2>🎬 YouTube Audio Library</h2><p>موسیقی و افکت‌های صوتی برای تولید محتوا در یوتیوب. بعضی قطعه‌ها نیاز به ذکر نام سازنده دارند؛ شرایط استفاده خارج از یوتیوب را جداگانه بررسی کن.</p><a class="btn gold" href="https://www.youtube.com/audiolibrary" target="_blank" rel="noopener">باز کردن کتابخانهٔ صوتی یوتیوب</a></article>
+  </div>
+ </div>
+ <div class="warning">⚠️ نمی‌شود تمام آهنگ‌های اینترنت را بدون اجازه در سایت بازنشر یا پخش کرد؛ بسیاری از آن‌ها حق نشر دارند. این بخش فقط منابع موسیقی با مجوزهای قابل‌بررسی را معرفی می‌کند. هنوز فایل صوتی اختصاصی برای قسمت‌های پادکست دریافت نشده، پس پخش‌کنندهٔ ساختگی قرار نداده‌ام.</div>
+ <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button><button class="btn blue" onclick="showPage('channel')">رفتن به صفحهٔ کانال</button></div>
+</section>
+
 <footer>LegendCraft • سایت خدمات ماینکرافت</footer>
 </main>
 <script>
