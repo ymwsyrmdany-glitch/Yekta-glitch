@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a35">
+<title>LegendCraft | دنیای ماینکرافت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=Press+Start+2P&family=Righteous&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#101a35;--panel:#091227ee;--blue:#168cff;--green:#20c978;--red:#ff5263;--line:#4775a866;--text:#f7f9ff;--muted:#a9bddc}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#193c70,#101a35 55%,#080d1c);color:var(--text);font-family:"Vazirmatn",Tahoma,Arial,sans-serif}
+.wrap{width:min(1050px,93%);margin:auto;padding:22px 0 30px}
+.head{text-align:center;margin:10px 0 22px}
+.brand{font-family:"Press Start 2P","Righteous",monospace;font-size:clamp(22px,5.2vw,42px);font-weight:400;line-height:1.8;letter-spacing:-2px;text-shadow:3px 3px 0 #071126,0 0 24px #36a5ff}
+.brand span{color:#62c5ff}
+.sub,footer{color:#a9bddc;font-size:13px}
+.iran-banner{margin:17px auto;padding:13px 10px;border-radius:15px;text-align:center;font-weight:900;font-size:clamp(18px,4.7vw,27px);background:linear-gradient(90deg,#159447 0 33.33%,#fff 33.33% 66.66%,#e83242 66.66%);color:#101a35;box-shadow:0 0 18px #25c87555;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 28px #25c875aa}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(17px,3vw,26px);box-shadow:0 18px 55px #0008}
+.screen{display:none}.screen.active{display:block}
+h1{text-align:center;font-size:clamp(24px,5vw,35px);margin:8px 0 14px}
+h2{margin:0 0 10px;color:#8fd4ff}
+.intro{text-align:center;color:#d8e6ff;line-height:2}
+.tag{display:inline-block;background:#183c66;border:1px solid #3c9ce8;color:#a9ddff;padding:6px 13px;border-radius:30px}
+.nav{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:18px 0}
+.btn,button.btn{border:0;border-radius:14px;padding:12px 17px;font-size:15px;font-weight:800;text-decoration:none;cursor:pointer;min-width:145px;text-align:center;font-family:inherit}
+.blue{background:linear-gradient(135deg,#168cff,#0756c9);color:white}.green{background:linear-gradient(135deg,#20c978,#078447);color:white}.red{background:linear-gradient(135deg,#ff5263,#c91d37);color:white}.gold{background:linear-gradient(135deg,#ffd56a,#d98c18);color:#201606}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:15px;margin-top:20px}
+.card{background:linear-gradient(145deg,#172b4c,#101b32);border:1px solid #35577f;border-radius:18px;padding:19px;transition:transform .18s,border-color .18s}
+.card:hover{transform:translateY(-3px);border-color:#69baff}
+.card p{color:#d2def2;line-height:1.9;font-size:14px}.card .btn{display:block;margin-top:11px}
+.bigicon{font-size:38px;margin-bottom:8px}
+.catalog-tools{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.catalog-tools input{flex:1;min-width:190px;background:#0d1b32;border:1px solid #4775a8;color:#fff;border-radius:12px;padding:12px;font:inherit}
+.mod{background:linear-gradient(145deg,#172b4c,#101b32);border:1px solid #35577f;border-radius:18px;padding:17px}
+.mod img{width:55px;height:55px;object-fit:cover;border-radius:12px;float:right;margin-left:12px}
+.mod h2{font-size:19px}.mod p{color:#d2def2;line-height:1.8;font-size:14px}
+.mod .btn{display:block;margin-top:12px}.small{color:#9eb4d4;font-size:12px}
+.warning{margin:20px 0;padding:15px;border-radius:15px;background:#4a1d27;border:1px solid #ff647b;color:#fff0f2;line-height:2;font-weight:bold}
+.logoBox{width:76px;height:76px;margin:0 auto 13px;border-radius:22px;display:grid;place-items:center;box-shadow:0 0 25px #168cff33}
+.bazaarLogo{background:linear-gradient(135deg,#fbd04b,#f28a20);color:#fff;font-size:39px;font-weight:900;text-shadow:0 2px 3px #8b4b00}
+.mojoLogo{background:linear-gradient(135deg,#42d392,#116b49);color:#062516;font-size:35px;font-weight:900}
+.pojavLogo{background:linear-gradient(135deg,#70b4ff,#2756a8);color:#061b3d;font-size:35px;font-weight:900}
+.rubikaLogo{background:linear-gradient(135deg,#ff7a28,#e60059,#563bff,#008cff);font-size:40px;font-weight:900}
+footer{text-align:center;margin-top:22px}
+@media(max-width:480px){.panel{padding:16px}.btn,button.btn{width:100%}.nav .btn{min-width:unset}}
+@media(prefers-reduced-motion:reduce){.iran-banner,.card{animation:none;transition:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="head">
+ <div class="brand">Legend<span>Craft</span></div>
+ <div class="sub">دنیای مودها، لانچرها و خدمات ماینکرافتی</div>
+ <div class="iran-banner">🇮🇷 کانال با سایت برای اولین بار در ایران</div>
+</header>
+
+<section id="home" class="screen active panel">
+ <div style="text-align:center"><span class="tag">به پورتال LegendCraft خوش آمدی</span></div>
+ <h1>خدمات سایت</h1>
+ <p class="intro">هر خدمت صفحهٔ جداگانهٔ خودش را دارد. کارت موردنظر را انتخاب کن و وارد بخش مربوط شو.</p>
+ <div class="cards">
+  <article class="card"><div class="bigicon">🧩</div><h2>مرکز مودها</h2><p>جست‌وجو و دریافت مودهای Minecraft Java Fabric 1.16.5 با فهرست پویا از Modrinth.</p><button class="btn blue" onclick="showPage('mods')">ورود به خدمات مود ←</button></article>
+  <article class="card"><div class="bigicon">🚀</div><h2>مرکز لانچرها</h2><p>صفحهٔ اختصاصی MojoLauncher و PojavLauncher، لوگو، لینک بازار و راه دریافت مستقیم رسمی.</p><button class="btn green" onclick="showPage('launchers')">ورود به لانچرها ←</button></article>
+  <article class="card"><div class="bigicon">📢</div><h2>کانال و ارتباط</h2><p>ورود به کانال روبیکا، ارسال پیشنهاد برای مودها و ارتباط با مدیریت.</p><button class="btn red" onclick="showPage('channel')">ورود به صفحهٔ کانال ←</button></article>
+  <article class="card"><div class="bigicon">🎙️</div><h2>مرکز پادکست</h2><p>صفحهٔ اختصاصی پادکست‌های ماینکرافتی LegendCraft؛ معرفی قسمت‌ها و دسترسی به فایل‌های صوتی.</p><button class="btn gold" onclick="showPage('podcast')">ورود به خدمات پادکست ←</button></article>
+ </div>
+</section>
+
+<section id="mods" class="screen panel">
+ <div style="text-align:center"><span class="tag">Minecraft Java • Fabric 1.16.5</span></div>
+ <h1>🧩 خدمات مود LegendCraft</h1>
+ <p class="intro">مود موردنظرت را جست‌وجو کن. نسخه‌های سازگار از Modrinth بارگذاری می‌شوند و کارت‌ها لینک دریافت مستقیم فایل را نشان می‌دهند.</p>
+ <div class="catalog-tools"><input id="modSearch" type="search" placeholder="جست‌وجوی مود (مثلاً minimap، furniture...)" aria-label="جست‌وجوی مود"><button class="btn blue" onclick="loadMods(true)">🔎 جست‌وجو</button></div>
+ <p class="small" id="catalogStatus">برای نمایش فهرست مودها روی جست‌وجو بزن. اتصال اینترنت لازم است.</p>
+ <div id="modCatalog" class="cards"></div>
+ <div class="nav"><button class="btn blue" id="moreMods" onclick="loadMods(false)" style="display:none">نمایش مودهای بیشتر</button></div>
+ <div class="warning">⚠️ توجه: پیش از نصب، نسخهٔ Minecraft، Fabric و وابستگی‌های مود را بررسی کن. برای EmoteCraft ممکن است Animation Library سازگار نیاز باشد.</div>
+ <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button><button class="btn green" onclick="showPage('launchers')">رفتن به خدمات لانچر</button></div>
+</section>
+
+<section id="launchers" class="screen panel">
+ <div style="text-align:center"><span class="tag">Android • Minecraft Java</span></div>
+ <h1>🚀 خدمات لانچر LegendCraft</h1>
+ <p class="intro">برای هر لانچر، صفحه و کارت مستقل همراه نشان اختصاصی و لینک کافه‌بازار آماده شده است.</p>
+ <div class="cards">
+  <article class="card" style="text-align:center">
+   <div class="logoBox mojoLogo">M</div><h2>MojoLauncher</h2><p>لانچر اجرای Minecraft Java روی اندروید با پشتیبانی از Fabric و Forge. برای اجرا، نسخهٔ بازی و حساب قانونی Minecraft لازم است.</p>
+   <span class="tag">APK رسمی حدود 87.2 MB*</span>
+   <a class="btn green" href="https://cafebazaar.ir/app/git.artdeell.mojo" target="_blank" rel="noopener">🛍️ دانلود از کافه‌بازار</a>
+   <a class="btn blue" href="https://mojolauncher.io/download/" target="_blank" rel="noopener">⬇️ دانلود مستقیم از سایت رسمی</a>
+   <p class="small">*حجم ممکن است با نسخهٔ تازه تغییر کند. دکمهٔ مستقیم به صفحهٔ دانلود رسمی می‌رود.</p>
+  </article>
+  <article class="card" style="text-align:center">
+   <div class="logoBox pojavLogo">P</div><h2>PojavLauncher</h2><p>لانچر شناخته‌شدهٔ Minecraft Java برای اندروید. پروژهٔ قدیمی Pojav دیگر به‌صورت فعال نگهداری نمی‌شود.</p>
+   <span class="tag">نسخهٔ بازار</span>
+   <a class="btn green" href="https://cafebazaar.ir/app/net.kdt.pojavlaunch" target="_blank" rel="noopener">🛍️ دانلود از کافه‌بازار</a>
+   <a class="btn gold" href="https://github.com/AngelAuraMC/Amethyst-Android" target="_blank" rel="noopener">🔗 پروژهٔ جانشین: Amethyst Android</a>
+   <p class="small">برای Pojav قدیمی، لینک APK مستقیم غیررسمی درج نشده تا فایل مشکوک پیشنهاد نشود.</p>
+  </article>
+ </div>
+ <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button><button class="btn blue" onclick="showPage('mods')">رفتن به خدمات مود</button></div>
+</section>
+
+<section id="channel" class="screen panel">
+ <div style="text-align:center"><div class="logoBox rubikaLogo">R</div><span class="tag">Rubika • LegendCraft</span></div>
+ <h1>📢 کانال و ارتباط با ما</h1>
+ <p class="intro">ویدئوهای ماینکرافتی، مودها و مطالب جدید را در کانال دنبال کن. برای پیشنهاد مود یا ارسال بازخورد از گزینهٔ ارتباط استفاده کن.</p>
+ <div class="cards">
+  <article class="card" style="text-align:center"><div class="bigicon">📣</div><h2>کانال LegendCraft</h2><p>رفتن به کانال روبیکا و دیدن محتوا و خبرهای سایت.</p><a class="btn blue" href="https://rubika.ir/legendcraft_iran" target="_blank" rel="noopener">ورود به کانال روبیکا</a></article>
+  <article class="card" style="text-align:center"><div class="bigicon">✉️</div><h2>انتقاد، پیشنهاد و درخواست مود</h2><p>از طریق پروفایل مدیریت، پیشنهاد مود یا بازخورد خودت را ارسال کن.</p><a class="btn green" href="https://rubika.ir/samigkashani" target="_blank" rel="noopener">ارتباط با مدیریت</a></article>
+ </div>
+ <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button></div>
+</section>
+
+<section id="podcast" class="screen panel">
+ <div style="text-align:center"><div class="logoBox" style="background:linear-gradient(135deg,#ffd56a,#d98c18);font-size:40px">🎙️</div><span class="tag">LegendCraft Audio</span></div>
+ <h1>🎧 خدمات پادکست LegendCraft</h1>
+ <p class="intro">اینجا خانهٔ پادکست‌های ماینکرافتی LegendCraft است؛ گفت‌وگو دربارهٔ مودها، لانچرها، آموزش‌ها و خبرهای دنیای Minecraft.</p>
+ <div class="cards">
+  <article class="card"><div class="bigicon">🎮</div><h2>پادکست ماینکرافت</h2><p>معرفی مودهای جذاب، تجربهٔ بازی و ایده‌های ساخت‌وساز. قسمت‌های صوتی پس از آماده‌شدن در همین بخش قرار می‌گیرند.</p><span class="tag">قسمت‌ها به‌زودی</span></article>
+  <article class="card"><div class="bigicon">🧰</div><h2>آموزش و راهنما</h2><p>موضوعاتی مثل نصب Fabric، کار با PojavLauncher و رفع خطاهای رایج می‌توانند به شکل قسمت‌های کوتاه صوتی منتشر شوند.</p><span class="tag">در حال آماده‌سازی</span></article>
+  <article class="card"><div class="bigicon">💡</div><h2>پیشنهاد موضوع</h2><p>موضوع پادکست بعدی را به مدیریت LegendCraft پیشنهاد بده.</p><a class="btn green" href="https://rubika.ir/samigkashani" target="_blank" rel="noopener">ارسال پیشنهاد پادکست</a></article>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <div class="bigicon">🌍</div>
+  <h2>دسته‌بندی آهنگ‌ها بر اساس زبان</h2>
+  <p>هر زبان بخش جداگانهٔ خودش را دارد. آهنگ‌ها و قسمت‌های صوتیِ دارای مجوز یا اجازهٔ انتشار در دستهٔ مربوط قرار می‌گیرند.</p>
+  <div class="cards">
+   <article class="card"><div class="bigicon">🇮🇷</div><h2>آهنگ‌های فارسی</h2><p>موسیقی و پادکست‌های فارسی</p><span class="tag">بخش فارسی</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+   <article class="card"><div class="bigicon">🇬🇧</div><h2>آهنگ‌های انگلیسی</h2><p>موسیقی و پادکست‌های انگلیسی</p><span class="tag">English</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+   <article class="card"><div class="bigicon">🇸🇦</div><h2>آهنگ‌های عربی</h2><p>موسیقی و پادکست‌های عربی</p><span class="tag">العربية</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+   <article class="card"><div class="bigicon">🇹🇷</div><h2>آهنگ‌های ترکی</h2><p>موسیقی و پادکست‌های ترکی</p><span class="tag">Türkçe</span><p class="small">فعلاً آهنگ منتشرشده‌ای در سایت ثبت نشده است.</p></article>
+  </div>
+ </div>
+ <div class="card" style="margin-top:18px">
+  <div class="bigicon">🎵</div>
+  <h2>کتابخانهٔ موسیقی</h2>
+  <p>مجموعه‌ای از آهنگ‌های قابل‌استفاده با مجوز روشن برای پادکست و محتوای LegendCraft. از این کتابخانه‌ها سبک دلخواهت را انتخاب کن؛ مجوز هر قطعه را پیش از استفاده بررسی کن.</p>
+  <div class="cards">
+   <article class="card"><h2>🌌 Pixabay Music</h2><p>موسیقی‌های متنوع برای پس‌زمینه، بازی و پادکست. شرایط مجوز همان قطعه را بررسی کن.</p><a class="btn green" href="https://pixabay.com/music/" target="_blank" rel="noopener">باز کردن کتابخانهٔ Pixabay</a></article>
+   <article class="card"><h2>🎼 Free Music Archive</h2><p>آهنگ‌های مستقل با مجوزهای گوناگون؛ مجوز هر آهنگ ممکن است متفاوت باشد و بعضی استفاده‌ها نیاز به ذکر نام سازنده دارند.</p><a class="btn blue" href="https://freemusicarchive.org/" target="_blank" rel="noopener">باز کردن Free Music Archive</a></article>
+   <article class="card"><h2>🎬 YouTube Audio Library</h2><p>موسیقی و افکت‌های صوتی برای تولید محتوا در یوتیوب. بعضی قطعه‌ها نیاز به ذکر نام سازنده دارند؛ شرایط استفاده خارج از یوتیوب را جداگانه بررسی کن.</p><a class="btn gold" href="https://www.youtube.com/audiolibrary" target="_blank" rel="noopener">باز کردن کتابخانهٔ صوتی یوتیوب</a></article>
+  </div>
+ </div>
+ <div class="warning">⚠️ نمی‌شود تمام آهنگ‌های اینترنت را بدون اجازه در سایت بازنشر یا پخش کرد؛ بسیاری از آن‌ها حق نشر دارند. این بخش فقط منابع موسیقی با مجوزهای قابل‌بررسی را معرفی می‌کند. هنوز فایل صوتی اختصاصی برای قسمت‌های پادکست دریافت نشده، پس پخش‌کنندهٔ ساختگی قرار نداده‌ام.</div>
+ <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button><button class="btn blue" onclick="showPage('channel')">رفتن به صفحهٔ کانال</button></div>
+</section>
+
+<footer>LegendCraft • سایت خدمات ماینکرافت</footer>
+</main>
+<script>
+function showPage(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+let modOffset=0,modQuery='',modBusy=false;
+async function loadMods(reset){
+ if(modBusy)return;modBusy=true;
+ const status=document.getElementById('catalogStatus'),catalog=document.getElementById('modCatalog'),more=document.getElementById('moreMods');
+ if(reset){modOffset=0;modQuery=document.getElementById('modSearch').value.trim();catalog.innerHTML='';more.style.display='none'}
+ status.textContent='در حال بارگذاری مودها از Modrinth…';
+ try{
+  const facets=JSON.stringify([['project_type:mod'],['versions:1.16.5'],['categories:fabric']]);
+  const url='https://api.modrinth.com/v2/search?'+new URLSearchParams({query:modQuery,facets,limit:'20',offset:String(modOffset),index:'relevance'});
+  const response=await fetch(url);if(!response.ok)throw Error('api');const data=await response.json();
+  if(!data.hits.length&&modOffset===0){status.textContent='مودی با این عبارت پیدا نشد؛ عبارت دیگری را جست‌وجو کن.';return}
+  const cards=await Promise.all(data.hits.map(async hit=>{
+   try{const r=await fetch('https://api.modrinth.com/v2/project/'+encodeURIComponent(hit.project_id)+'/version?'+new URLSearchParams({loaders:'["fabric"]',game_versions:'["1.16.5"]'}));if(!r.ok)return null;const versions=await r.json();const ver=versions.find(v=>v.files&&v.files.length);if(!ver)return null;const file=ver.files.find(f=>f.primary)||ver.files[0];return{hit,ver,file}}catch(e){return null}
+  }));
+  cards.filter(Boolean).forEach(({hit,ver,file})=>{
+   const article=document.createElement('article');article.className='mod';
+   const image=hit.icon_url?'<img src="'+escapeHtml(hit.icon_url)+'" alt="آیکون مود">':'';
+   article.innerHTML=image+'<h2>'+escapeHtml(hit.title)+'</h2><p>'+escapeHtml(hit.description||'مود ماینکرافت')+'</p><div class="small">Fabric • Minecraft 1.16.5 • '+escapeHtml(ver.version_number)+'</div><a class="btn green" href="'+escapeHtml(file.url)+'" target="_blank" rel="noopener">⬇ دانلود مستقیم مود</a>';
+   catalog.appendChild(article)
+  });
+  modOffset+=data.hits.length;more.style.display=modOffset<data.total_hits?'inline-block':'none';
+  status.textContent='تعداد کارت‌های مود سازگار نمایش‌داده‌شده: '+catalog.children.length+'؛ نتایج از Modrinth.';
+ }catch(e){status.textContent='بارگذاری انجام نشد. اینترنت را بررسی کن و دوباره تلاش کن.'}
+ finally{modBusy=false}
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+</script>
+</body>
+</html>
