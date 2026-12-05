@@ -11,15 +11,18 @@
 <style>
 *{box-sizing:border-box}
 :root{--bg:#101a35;--panel:#091227ee;--blue:#168cff;--green:#20c978;--red:#ff5263;--line:#4775a866;--text:#f7f9ff;--muted:#a9bddc}
-body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#193c70,#101a35 55%,#080d1c);color:var(--text);font-family:"Vazirmatn",Tahoma,Arial,sans-serif}
+body{margin:0;min-height:100vh;background:linear-gradient(180deg,rgba(8,18,28,.18),rgba(8,18,28,.32)),url("https://cdn.wallpapersafari.com/52/32/2x7Tdst.webp") center center/cover fixed no-repeat;color:var(--text);font-family:"Vazirmatn",Tahoma,Arial,sans-serif}
+/* Vivid Minecraft world palette: saturated grass, dirt and sky tones */
+:root{--bg:#173c24;--panel:rgba(18,39,26,.88);--blue:#36a9ff;--green:#57d532;--red:#ff5968;--line:rgba(115,224,91,.62);--text:#fffdf1;--muted:#d5f2ce}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(64,177,255,.10) 0%,rgba(90,200,70,.06) 45%,rgba(80,42,18,.12) 100%)}
 .wrap{width:min(1050px,93%);margin:auto;padding:22px 0 30px}
 .head{text-align:center;margin:10px 0 22px}
-.brand{font-family:"Press Start 2P","Righteous",monospace;font-size:clamp(22px,5.2vw,42px);font-weight:400;line-height:1.8;letter-spacing:-2px;text-shadow:3px 3px 0 #071126,0 0 24px #36a5ff}
-.brand span{color:#62c5ff}
+.brand{direction:ltr;unicode-bidi:isolate;display:flex;justify-content:center;flex-wrap:wrap;font-family:"Press Start 2P","Righteous",monospace;font-size:clamp(22px,5.2vw,42px);font-weight:400;line-height:1.8;letter-spacing:-2px;text-shadow:3px 3px 0 #071126,0 0 24px #36a5ff}
+.brand .block-letter{display:inline-block;padding:3px 4px;margin:0 1px;border:2px solid rgba(255,255,255,.25);border-radius:3px;background:linear-gradient(180deg,#75c84b 0 24%,#4a8f2d 24% 31%,#795331 31% 100%);color:#fff;text-shadow:2px 2px 0 #26351d,0 0 4px #111;box-shadow:0 4px 0 #34251b,0 5px 7px #0008;transform:translateY(-1px)}.brand .block-letter:nth-child(3n){background:linear-gradient(180deg,#4f8e3b 0 25%,#386b2c 25% 32%,#68452c 32% 100%)}.brand .block-letter:nth-child(4n){background:linear-gradient(180deg,#8b8b8b 0 25%,#666 25% 32%,#4a4a4a 32% 100%)}
 .sub,footer{color:#a9bddc;font-size:13px}
 .iran-banner{margin:17px auto;padding:13px 10px;border-radius:15px;text-align:center;font-weight:900;font-size:clamp(18px,4.7vw,27px);background:linear-gradient(90deg,#159447 0 33.33%,#fff 33.33% 66.66%,#e83242 66.66%);color:#101a35;box-shadow:0 0 18px #25c87555;animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 28px #25c875aa}}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(17px,3vw,26px);box-shadow:0 18px 55px #0008}
+.panel{background:var(--panel);border:2px solid var(--line);border-radius:24px;padding:clamp(17px,3vw,26px);box-shadow:0 18px 55px #0008}
 .screen{display:none}.screen.active{display:block}
 h1{text-align:center;font-size:clamp(24px,5vw,35px);margin:8px 0 14px}
 h2{margin:0 0 10px;color:#8fd4ff}
@@ -27,15 +30,15 @@ h2{margin:0 0 10px;color:#8fd4ff}
 .tag{display:inline-block;background:#183c66;border:1px solid #3c9ce8;color:#a9ddff;padding:6px 13px;border-radius:30px}
 .nav{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:18px 0}
 .btn,button.btn{border:0;border-radius:14px;padding:12px 17px;font-size:15px;font-weight:800;text-decoration:none;cursor:pointer;min-width:145px;text-align:center;font-family:inherit}
-.blue{background:linear-gradient(135deg,#168cff,#0756c9);color:white}.green{background:linear-gradient(135deg,#20c978,#078447);color:white}.red{background:linear-gradient(135deg,#ff5263,#c91d37);color:white}.gold{background:linear-gradient(135deg,#ffd56a,#d98c18);color:#201606}
+.blue{background:linear-gradient(135deg,#38b6ff,#0871d8);color:white}.green{background:linear-gradient(135deg,#70e34a,#238d20);color:white}.red{background:linear-gradient(135deg,#ff5263,#c91d37);color:white}.gold{background:linear-gradient(135deg,#ffd56a,#d98c18);color:#201606}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:15px;margin-top:20px}
-.card{background:linear-gradient(145deg,#172b4c,#101b32);border:1px solid #35577f;border-radius:18px;padding:19px;transition:transform .18s,border-color .18s}
+.card{background:linear-gradient(145deg,rgba(46,91,36,.94),rgba(28,57,31,.96));border:1px solid #7acb4f;border-radius:18px;padding:19px;transition:transform .18s,border-color .18s}
 .card:hover{transform:translateY(-3px);border-color:#69baff}
 .card p{color:#d2def2;line-height:1.9;font-size:14px}.card .btn{display:block;margin-top:11px}
 .bigicon{font-size:38px;margin-bottom:8px}
 .catalog-tools{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
 .catalog-tools input{flex:1;min-width:190px;background:#0d1b32;border:1px solid #4775a8;color:#fff;border-radius:12px;padding:12px;font:inherit}
-.mod{background:linear-gradient(145deg,#172b4c,#101b32);border:1px solid #35577f;border-radius:18px;padding:17px}
+.mod{background:linear-gradient(145deg,rgba(46,91,36,.94),rgba(28,57,31,.96));border:1px solid #7acb4f;border-radius:18px;padding:17px}
 .mod img{width:55px;height:55px;object-fit:cover;border-radius:12px;float:right;margin-left:12px}
 .mod h2{font-size:19px}.mod p{color:#d2def2;line-height:1.8;font-size:14px}
 .mod .btn{display:block;margin-top:12px}.small{color:#9eb4d4;font-size:12px}
@@ -53,7 +56,7 @@ footer{text-align:center;margin-top:22px}
 <body>
 <main class="wrap">
 <header class="head">
- <div class="brand">Legend<span>Craft</span></div>
+ <div class="brand" aria-label="LegendCraft"><span class="block-letter">L</span><span class="block-letter">E</span><span class="block-letter">G</span><span class="block-letter">E</span><span class="block-letter">N</span><span class="block-letter">D</span><span class="block-letter">C</span><span class="block-letter">R</span><span class="block-letter">A</span><span class="block-letter">F</span><span class="block-letter">T</span></div>
  <div class="sub">دنیای مودها، لانچرها و خدمات ماینکرافتی</div>
  <div class="iran-banner">🇮🇷 کانال با سایت برای اولین بار در ایران</div>
 </header>
@@ -101,6 +104,16 @@ footer{text-align:center;margin-top:22px}
    <a class="btn green" href="https://cafebazaar.ir/app/net.kdt.pojavlaunch" target="_blank" rel="noopener">🛍️ دانلود از کافه‌بازار</a>
    <a class="btn gold" href="https://github.com/AngelAuraMC/Amethyst-Android" target="_blank" rel="noopener">🔗 پروژهٔ جانشین: Amethyst Android</a>
    <p class="small">برای Pojav قدیمی، لینک APK مستقیم غیررسمی درج نشده تا فایل مشکوک پیشنهاد نشود.</p>
+  </article>
+  <article class="card" style="text-align:center">
+   <div class="logoBox" style="background:linear-gradient(135deg,#58a7ff,#234d9b);font-size:34px">❄️</div><h2>Cold Launcher</h2><p>پروژهٔ ColdLauncher در GitHub. در صفحهٔ Releases فعلاً فایل انتشار آماده‌ای نمایش داده نشده؛ لینک را برای بررسی سورس گذاشته‌ایم.</p>
+   <a class="btn blue" href="https://github.com/cold233/ColdLauncher" target="_blank" rel="noopener">🔗 صفحهٔ پروژه در GitHub</a>
+   <a class="btn gold" href="https://github.com/cold233/ColdLauncher/releases" target="_blank" rel="noopener">بررسی انتشارها</a>
+  </article>
+  <article class="card" style="text-align:center">
+   <div class="logoBox" style="background:linear-gradient(135deg,#55b7ff,#1847a3);font-size:32px">T</div><h2>TLauncher</h2><p>لانچر Minecraft برای رایانه. برای آشنایی با دامنه‌های رسمی و دریافت برنامه، به وب‌سایت رسمی مراجعه کن.</p>
+   <a class="btn green" href="https://tlauncher.org/en/" target="_blank" rel="noopener">🌐 وب‌سایت رسمی TLauncher</a>
+   <a class="btn blue" href="https://tlauncher.org/en/official-domain-list.html" target="_blank" rel="noopener">بررسی دامنه‌های رسمی</a>
   </article>
  </div>
  <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button><button class="btn blue" onclick="showPage('mods')">رفتن به خدمات مود</button></div>
@@ -192,6 +205,34 @@ footer{text-align:center;margin-top:22px}
   <article class="card"><h2>تارود</h2><p>اخبار دماوند، گیلاوند، رودهن و اطراف</p><a class="btn green" href="https://tarood.ir/" target="_blank" rel="noopener">تارود دماوند ↗</a></article>
   <article class="card"><h2>عصر شرق</h2><p>اخبار دماوند و شرق استان تهران</p><a class="btn green" href="https://asrshargh.ir/" target="_blank" rel="noopener">عصر شرق ↗</a></article>
   <article class="card"><h2>خبرگزاری صداوسیما</h2><a class="btn red" href="https://www.iribnews.ir/" target="_blank" rel="noopener">IRIB News ↗</a></article>
+  <article class="card"><h2>ایرنا</h2><a class="btn blue" href="https://www.irna.ir/" target="_blank" rel="noopener">ایرنا ↗</a></article>
+  <article class="card"><h2>ایسنا</h2><a class="btn blue" href="https://www.isna.ir/" target="_blank" rel="noopener">ایسنا ↗</a></article>
+  <article class="card"><h2>تسنیم</h2><a class="btn blue" href="https://www.tasnimnews.com/fa" target="_blank" rel="noopener">تسنیم ↗</a></article>
+  <article class="card"><h2>باشگاه خبرنگاران جوان</h2><a class="btn blue" href="https://www.yjc.ir/" target="_blank" rel="noopener">YJC ↗</a></article>
+  <article class="card"><h2>خبرگزاری دانشجو</h2><a class="btn blue" href="https://www.snn.ir/" target="_blank" rel="noopener">SNN ↗</a></article>
+  <article class="card"><h2>ایلنا</h2><a class="btn blue" href="https://www.ilna.ir/" target="_blank" rel="noopener">ایلنا ↗</a></article>
+  <article class="card"><h2>میزان</h2><a class="btn blue" href="https://www.mizanonline.ir/" target="_blank" rel="noopener">میزان ↗</a></article>
+  <article class="card"><h2>خبرآنلاین</h2><a class="btn blue" href="https://www.khabaronline.ir/" target="_blank" rel="noopener">خبرآنلاین ↗</a></article>
+  <article class="card"><h2>مشرق نیوز</h2><a class="btn blue" href="https://www.mashreghnews.ir/" target="_blank" rel="noopener">مشرق ↗</a></article>
+  <article class="card"><h2>عصر ایران</h2><a class="btn blue" href="https://www.asriran.com/" target="_blank" rel="noopener">عصر ایران ↗</a></article>
+  <article class="card"><h2>انتخاب</h2><a class="btn blue" href="https://www.entekhab.ir/" target="_blank" rel="noopener">انتخاب ↗</a></article>
+  <article class="card"><h2>فرارو</h2><a class="btn blue" href="https://fararu.com/" target="_blank" rel="noopener">فرارو ↗</a></article>
+  <article class="card"><h2>همشهری آنلاین</h2><a class="btn blue" href="https://www.hamshahrionline.ir/" target="_blank" rel="noopener">همشهری ↗</a></article>
+  <article class="card"><h2>جام جم آنلاین</h2><a class="btn blue" href="https://jamejamonline.ir/" target="_blank" rel="noopener">جام جم ↗</a></article>
+  <article class="card"><h2>شفقنا</h2><a class="btn blue" href="https://fa.shafaqna.com/" target="_blank" rel="noopener">شفقنا ↗</a></article>
+  <article class="card"><h2>ایکنا</h2><a class="btn blue" href="https://iqna.ir/" target="_blank" rel="noopener">ایکنا ↗</a></article>
+  <article class="card"><h2>خبرگزاری برنا</h2><a class="btn blue" href="https://www.borna.news/" target="_blank" rel="noopener">برنا ↗</a></article>
+  <article class="card"><h2>خبرگزاری آنا</h2><a class="btn blue" href="https://ana.ir/" target="_blank" rel="noopener">آنا ↗</a></article>
+  <article class="card"><h2>قدس آنلاین</h2><a class="btn blue" href="https://www.qudsonline.ir/" target="_blank" rel="noopener">قدس آنلاین ↗</a></article>
+  <article class="card"><h2>موج</h2><a class="btn blue" href="https://www.mojnews.com/" target="_blank" rel="noopener">موج ↗</a></article>
+  <article class="card"><h2>شبستان</h2><a class="btn blue" href="https://www.shabestan.news/" target="_blank" rel="noopener">شبستان ↗</a></article>
+  <article class="card"><h2>خانه ملت</h2><a class="btn blue" href="https://www.icana.ir/" target="_blank" rel="noopener">خانه ملت ↗</a></article>
+  <article class="card"><h2>خبرگزاری دفاع مقدس</h2><a class="btn blue" href="https://defapress.ir/" target="_blank" rel="noopener">دفاع مقدس ↗</a></article>
+  <article class="card"><h2>رسا</h2><a class="btn blue" href="https://www.rasanews.ir/" target="_blank" rel="noopener">رسا ↗</a></article>
+  <article class="card"><h2>ابنا</h2><a class="btn blue" href="https://www.abna24.com/" target="_blank" rel="noopener">ابنا ↗</a></article>
+  <article class="card"><h2>الف</h2><a class="btn blue" href="https://www.alef.ir/" target="_blank" rel="noopener">الف ↗</a></article>
+  <article class="card"><h2>پارسینه</h2><a class="btn blue" href="https://www.parsine.com/" target="_blank" rel="noopener">پارسینه ↗</a></article>
+  <article class="card"><h2>رجانیوز</h2><a class="btn blue" href="https://www.rajanews.com/" target="_blank" rel="noopener">رجانیوز ↗</a></article>
  </div>
  <h2>💬 پیام‌رسان‌ها و شبکه‌های اجتماعی</h2><div class="cards">
   <article class="card"><h2>ایتا</h2><a class="btn green" href="https://eitaa.com/" target="_blank" rel="noopener">باز کردن ایتا ↗</a></article>
@@ -208,12 +249,33 @@ footer{text-align:center;margin-top:22px}
   <article class="card"><h2>شبکه چهار</h2><a class="btn blue" href="https://tv4.ir/" target="_blank" rel="noopener">سایت شبکه چهار ↗</a></article>
   <article class="card"><h2>شبکه امید</h2><p>پخش از درگاه تلوبیون</p><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">مشاهده در تلوبیون ↗</a></article>
   <article class="card"><h2>شبکه پویا</h2><p>پخش از درگاه تلوبیون</p><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">مشاهده در تلوبیون ↗</a></article>
-  <article class="card"><h2>دیگر شبکه‌های صداوسیما</h2><p>شبکه‌های سراسری، استانی، کودک و رادیویی</p><a class="btn red" href="https://telewebion.com/" target="_blank" rel="noopener">فهرست شبکه‌ها در تلوبیون ↗</a></article>
+  <article class="card"><h2>شبکه آموزش</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه قرآن</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه نسیم</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه ورزش</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه مستند</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه نمایش</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه تماشا</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه سلامت</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه کودک پویا</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه نوجوان امید</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه نهال</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه افق</h2><a class="btn blue" href="https://telewebion.com/" target="_blank" rel="noopener">سایت/پخش ↗</a></article>
+  <article class="card"><h2>شبکه تهران</h2><a class="btn blue" href="https://tv5.ir/" target="_blank" rel="noopener">سایت شبکه تهران ↗</a></article>
+  <article class="card"><h2>شبکه خبر ۲</h2><a class="btn blue" href="https://irinn.ir/" target="_blank" rel="noopener">سایت شبکه خبر ↗</a></article>
+  <article class="card"><h2>شبکه iFilm فارسی</h2><a class="btn blue" href="https://www.ifilm.ir/" target="_blank" rel="noopener">سایت iFilm ↗</a></article>
+  <article class="card"><h2>شبکه العالم</h2><a class="btn blue" href="https://www.alalam.ir/" target="_blank" rel="noopener">سایت العالم ↗</a></article>
+  <article class="card"><h2>شبکه سحر</h2><a class="btn blue" href="https://www.sahartv.ir/" target="_blank" rel="noopener">سایت سحر ↗</a></article>
+  <article class="card"><h2>Press TV</h2><a class="btn blue" href="https://www.presstv.ir/" target="_blank" rel="noopener">Press TV ↗</a></article>
+  <article class="card"><h2>شبکه جام جم</h2><a class="btn blue" href="https://jamejamnetwork.ir/" target="_blank" rel="noopener">جام جم ↗</a></article>
+  <article class="card"><h2>شبکه‌های استانی</h2><p>فهرست کانال‌های استانی از درگاه پخش در دسترس است.</p><a class="btn red" href="https://telewebion.com/" target="_blank" rel="noopener">فهرست شبکه‌ها ↗</a></article>
+  <article class="card"><h2>رادیوهای صداوسیما</h2><p>رادیو پیام، جوان، فرهنگ، قرآن، گفتگو، معارف و ورزش</p><a class="btn red" href="https://radio.ir/" target="_blank" rel="noopener">درگاه رادیو ↗</a></article>
+  <article class="card"><h2>فهرست کامل شبکه‌ها</h2><p>شبکه‌های سراسری، استانی، بین‌المللی و رادیویی</p><a class="btn red" href="https://telewebion.com/" target="_blank" rel="noopener">مشاهده فهرست ↗</a></article>
  </div>
  <div class="nav"><button class="btn red" onclick="showPage('home')">↩ بازگشت به صفحهٔ اصلی</button><button class="btn gold" onclick="showPage('podcast')">رفتن به پادکست</button></div>
 </section>
 
-<footer>LegendCraft • سایت خدمات ماینکرافت</footer>
+<footer>LegendCraft • درگاه ماینکرافت، لانچرها، خبرگزاری‌ها و شبکه‌ها</footer>
 </main>
 <script>
 function showPage(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
